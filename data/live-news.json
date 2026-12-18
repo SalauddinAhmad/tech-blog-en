@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T07:18:34+06:00",
+  "lastUpdated": "2026-12-18T13:56:50+06:00",
   "news": [
     {
       "id": "114f877197fa",
@@ -18,7 +18,7 @@
     },
     {
       "id": "e53cf84bf1ad",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "sourceIcon": "bbc",
@@ -123,7 +123,7 @@
     },
     {
       "id": "1469eee72458",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch",
       "sourceIcon": "crunch",
@@ -188,7 +188,7 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-17T20:44:55Z",
-      "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 258 # Comments: 62",
+      "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 347 # Comments: 101",
       "topic": "Security",
       "topicIcon": "🔒",
       "importance": 6,
@@ -212,49 +212,19 @@
       "summary_en": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
     },
     {
-      "id": "8c65bfef756a",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-12-17T01:19:32Z",
-      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "id": "7746de6878ba",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "sourceIcon": "crunch",
+      "pubDate": "2026-12-18T01:32:25Z",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "topic": "AI/ML",
       "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 5,
+      "importance": 6,
+      "reliability": 4,
       "summary_bn": "",
-      "summary_en": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
-    },
-    {
-      "id": "995c0b925577",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-12-17T02:23:09Z",
-      "description": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "topic": "Hardware",
-      "topicIcon": "💻",
-      "importance": 5,
-      "reliability": 5,
-      "summary_bn": "",
-      "summary_en": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's adva..."
-    },
-    {
-      "id": "c123b6bcf7af",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-12-17T03:28:01Z",
-      "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 5,
-      "summary_bn": "",
-      "summary_en": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
+      "summary_en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi..."
     },
     {
       "id": "9b550e3fb1dd",
@@ -345,6 +315,36 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your coun..."
+    },
+    {
+      "id": "174b9762978a",
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-12-18T04:55:30Z",
+      "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 214 # Comments: 54",
+      "topic": "Security",
+      "topicIcon": "🔒",
+      "importance": 5,
+      "reliability": 3,
+      "summary_bn": "",
+      "summary_en": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=415391..."
+    },
+    {
+      "id": "7a8779ea8c0c",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "sourceIcon": "bbc",
+      "pubDate": "2026-12-18T07:06:04Z",
+      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 5,
+      "reliability": 5,
+      "summary_bn": "",
+      "summary_en": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
     },
     {
       "id": "69620c192843",
@@ -452,21 +452,6 @@
       "summary_en": "The social media platform said it strongly disagreed with the decision and would be appealing."
     },
     {
-      "id": "a12bc9dd0fdd",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch",
-      "sourceIcon": "crunch",
-      "pubDate": "2026-12-17T15:21:16Z",
-      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from fr..."
-    },
-    {
       "id": "8374e3eb2ac6",
       "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
       "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
@@ -518,13 +503,13 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-17T17:08:18Z",
-      "description": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 167 # Comments: 70",
+      "description": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 200 # Comments: 79",
       "topic": "Startups",
       "topicIcon": "🚀",
       "importance": 4,
       "reliability": 3,
       "summary_bn": "",
-      "summary_en": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 167 # Comment..."
+      "summary_en": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 200 # Comment..."
     },
     {
       "id": "e055e1d5833a",
@@ -585,21 +570,6 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "Claude can also now live translate a conversation with another person"
-    },
-    {
-      "id": "26bf876358f1",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "TheVerge",
-      "sourceIcon": "verge",
-      "pubDate": "2026-12-17T18:12:25Z",
-      "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in othe..."
     },
     {
       "id": "fb5dccb09bc4",
@@ -750,6 +720,36 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape."
+    },
+    {
+      "id": "4a70df600f04",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "sourceIcon": "crunch",
+      "pubDate": "2026-12-17T20:52:29Z",
+      "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of..."
+    },
+    {
+      "id": "561f0ce88a43",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "source": "TheVerge",
+      "sourceIcon": "verge",
+      "pubDate": "2026-12-17T21:00:00Z",
+      "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling [&#8230;]",
+      "topic": "Other",
+      "topicIcon": "📰",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buyi..."
     }
   ]
 }
