@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T07:15:56+06:00",
+  "lastUpdated": "2026-12-24T14:34:54+06:00",
   "news": [
     {
       "id": "ea0f3d647be2",
@@ -212,21 +212,6 @@
       "summary_en": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return."
     },
     {
-      "id": "177aeaf039ab",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News",
-      "sourceIcon": "hn",
-      "pubDate": "2026-12-23T19:26:21Z",
-      "description": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal. Comments URL: https://news.ycombinator.com/item?id=51027707 Points: 393 # Comments: 167",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 3,
-      "summary_bn": "",
-      "summary_en": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak B..."
-    },
-    {
       "id": "48aa3a61bb19",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
@@ -255,21 +240,6 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone act..."
-    },
-    {
-      "id": "ef2478f10792",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "source": "Wired",
-      "sourceIcon": "wired",
-      "pubDate": "2026-12-23T07:00:00Z",
-      "description": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "topic": "Regulation",
-      "topicIcon": "⚖️",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Ru..."
     },
     {
       "id": "9133e90c49ec",
@@ -512,21 +482,6 @@
       "summary_en": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing."
     },
     {
-      "id": "1d1b144518d8",
-      "title": "The Waymo Wars Are Just Beginning",
-      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-      "source": "Wired",
-      "sourceIcon": "wired",
-      "pubDate": "2026-12-23T11:00:00Z",
-      "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 3,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That coul..."
-    },
-    {
       "id": "ac5aa5e15dd5",
       "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
       "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
@@ -540,6 +495,21 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork O..."
+    },
+    {
+      "id": "1d1b144518d8",
+      "title": "The Waymo Wars Are Just Beginning",
+      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "source": "Wired",
+      "sourceIcon": "wired",
+      "pubDate": "2026-12-23T11:00:00Z",
+      "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 3,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That coul..."
     },
     {
       "id": "89c9f01021c3",
@@ -653,7 +623,7 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-23T20:02:11Z",
-      "description": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 129 # Comments: 31",
+      "description": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 42",
       "topic": "Web/JavaScript",
       "topicIcon": "🌐",
       "importance": 3,
@@ -662,19 +632,19 @@
       "summary_en": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinat..."
     },
     {
-      "id": "16cf5c3a07a6",
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "link": "https://news.ycombinator.com/item?id=51028704",
+      "id": "7a6cbe46c792",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "source": "Hacker News",
       "sourceIcon": "hn",
-      "pubDate": "2026-12-23T20:49:18Z",
-      "description": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. Comments URL: https://news.ycombinator.com/item?id=51028704 Points: 163 # Comments: 169",
+      "pubDate": "2026-12-23T21:04:41Z",
+      "description": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 122 # Comments: 40",
       "topic": "Startups",
       "topicIcon": "🚀",
       "importance": 3,
       "reliability": 3,
       "summary_bn": "",
-      "summary_en": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subj..."
+      "summary_en": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL..."
     },
     {
       "id": "2baee512aa02",
@@ -683,7 +653,7 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-23T21:18:15Z",
-      "description": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 85 # Comments: 43",
+      "description": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 199 # Comments: 107",
       "topic": "Startups",
       "topicIcon": "🚀",
       "importance": 3,
@@ -692,49 +662,49 @@
       "summary_en": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee47..."
     },
     {
-      "id": "3afb74a181bc",
-      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "id": "fd0193666bbc",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "link": "https://nissestyrelsen.dk/en/index.html",
       "source": "Hacker News",
       "sourceIcon": "hn",
-      "pubDate": "2026-12-24T00:49:37Z",
-      "description": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 5 # Comments: 0",
+      "pubDate": "2026-12-24T00:50:46Z",
+      "description": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 30 # Comments: 7",
+      "topic": "Web/JavaScript",
+      "topicIcon": "🌐",
+      "importance": 3,
+      "reliability": 3,
+      "summary_bn": "",
+      "summary_en": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points:..."
+    },
+    {
+      "id": "31129c471b86",
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-12-24T07:01:01Z",
+      "description": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+      "topic": "Startups",
+      "topicIcon": "🚀",
+      "importance": 3,
+      "reliability": 3,
+      "summary_bn": "",
+      "summary_en": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.c..."
+    },
+    {
+      "id": "acb479e686c1",
+      "title": "The new programming languages are telling you what your job is now",
+      "link": "https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-12-24T07:52:14Z",
+      "description": "Article URL: https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now Comments URL: https://news.ycombinator.com/item?id=51034663 Points: 4 # Comments: 0",
       "topic": "AI/ML",
       "topicIcon": "🤖",
       "importance": 3,
       "reliability": 3,
       "summary_bn": "",
-      "summary_en": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.c..."
-    },
-    {
-      "id": "ff6ed301d689",
-      "title": "Inference engineering for decision models",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "source": "Hacker News",
-      "sourceIcon": "hn",
-      "pubDate": "2026-12-23T17:15:15Z",
-      "description": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 99 # Comments: 10",
-      "topic": "Startups",
-      "topicIcon": "🚀",
-      "importance": 2,
-      "reliability": 3,
-      "summary_bn": "",
-      "summary_en": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinat..."
-    },
-    {
-      "id": "ec8ad015e6b1",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "sourceIcon": "hn",
-      "pubDate": "2026-12-23T17:46:50Z",
-      "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 336 # Comments: 163",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 2,
-      "reliability": 3,
-      "summary_bn": "",
-      "summary_en": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Po..."
+      "summary_en": "Article URL: https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now Comments U..."
     },
     {
       "id": "ac00329a4f2a",
@@ -743,13 +713,43 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-23T17:58:39Z",
-      "description": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 125 # Comments: 40",
+      "description": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166 # Comments: 51",
       "topic": "Web/JavaScript",
       "topicIcon": "🌐",
       "importance": 2,
       "reliability": 3,
       "summary_bn": "",
-      "summary_en": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 125..."
+      "summary_en": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166..."
+    },
+    {
+      "id": "af2e248fe0da",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-12-23T19:56:25Z",
+      "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 161 # Comments: 77",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 2,
+      "reliability": 3,
+      "summary_bn": "",
+      "summary_en": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinat..."
+    },
+    {
+      "id": "887ee030255d",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-12-23T20:45:35Z",
+      "description": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 107 # Comments: 17",
+      "topic": "Startups",
+      "topicIcon": "🚀",
+      "importance": 2,
+      "reliability": 3,
+      "summary_bn": "",
+      "summary_en": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 10..."
     }
   ]
 }
